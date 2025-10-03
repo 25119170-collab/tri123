@@ -1,2 +1,4 @@
 # tri123
-Du an dau tien 3 cua toi 
+Nguyen TieN Duc Tri 
+25119170
+Toi la ductri
